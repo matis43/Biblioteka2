@@ -2,18 +2,24 @@
 
 namespace Biblioteka2
 {
-    public class Class1
+    public class Kierownica
     {
 
-        public Class1()
+
+    }
+        public class Auto
+        {
+
+            public Auto(Kierownica class1)
         {
 #if NET461
     Console.WriteLine("Konstruktor klasy Class1 z Biblioteka2 w NET 461");
 #else
-    Console.WriteLine("Konstruktor klasy Class1 z Biblioteka2 w NET 9");
+            Console.WriteLine("Konstruktor klasy Class1 z Biblioteka2 w NET 9");
 #endif
-
         }
-
     }
 }
+
+        
+

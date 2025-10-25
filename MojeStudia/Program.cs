@@ -1,11 +1,17 @@
-﻿using Biblioteka2;
+﻿using Autofac;
+using Biblioteka2;
 using System;
 
 class Program
 {
     public static void Main(string[] args)
     {
-        Class1 objekt = new Class1();
+        ContainerBuilder cb = new ContainerBuilder();
+        cb.RegisterType<Kierownica>();
+        cb.RegisterType<Auto>();
+        var container = cb.Build();
+        Auto objekt = new Auto(new Kierownica());
+        var auto = container.Resolve<Auto>();
         Console.WriteLine("Hello, World!");
     }
 }
