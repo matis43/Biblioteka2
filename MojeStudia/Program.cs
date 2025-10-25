@@ -11,7 +11,12 @@ class Program
         cb.RegisterType<Auto>();
         var container = cb.Build();
         Auto objekt = new Auto(new Kierownica());
+        var zmienna = Kierownica.Nazwa;
+        var zmienna1 = Kierownica.Nazwa1;
+
         var auto = container.Resolve<Auto>();
+        Console.WriteLine(zmienna);
+        Console.WriteLine(zmienna1);
         Console.WriteLine("Hello, World!");
     }
 }
