@@ -4,12 +4,13 @@ namespace Biblioteka2
 {
     public class Kierownica
     {
-
+        public const string Nazwa = "Auto z Bbiblioteka2";
+        public static readonly string Nazwa1 = "Auto z Bbiblioteka2 dodany przez NUGET";
 
     }
         public class Auto
         {
-
+        
             public Auto(Kierownica kierownica)
         {
 #if NET461

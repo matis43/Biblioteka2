@@ -9,10 +9,11 @@
 
   <ItemGroup>
     <PackageReference Include="Autofac" Version="8.4.0" />
+    <PackageReference Include="Biblioteka2" Version="0.0.3" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Biblioteka2\Biblioteka2.csproj" />
+	<ProjectReference Include="..\Biblioteka2\Biblioteka2.csproj" />
   </ItemGroup>
 
 </Project>
